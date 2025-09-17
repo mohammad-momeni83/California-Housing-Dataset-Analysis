@@ -2,7 +2,7 @@
 
 A simple project exploring the California housing dataset using Python. The goal is to analyze data patterns and build a regression model to predict housing prices.
 
-# Tools :
+# Tools 
 
 Pandas → data analysis
 Matplotlib → visualization
